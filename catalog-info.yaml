@@ -1,0 +1,29 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: abc-code
+  description: abc integration code
+  tags:
+    - java
+  links:
+    - url: https://devspaces.apps.sno.myocp.net/?storageType=per-workspace#https://github.com/localidp/acapp-abc-code-service
+      title: OpenShift Dev Spaces
+      icon: web
+    - url: https://hawtio-online-hawtio-operator.apps.sno.myocp.net/online/discover
+      title: HawtIO
+      icon: web
+  annotations:
+    github.com/project-slug: localidp/acapp-abc-code-service
+    backstage.io/kubernetes-id: abc-code
+    backstage.io/kubernetes-label-selector: system=acapp
+    janus-idp.io/tekton : abc-code-service
+spec:
+  type: service
+  lifecycle: production
+  owner: group:default/martin sauve
+  system: system:default/acapp
+  
+  providesApis: 
+    - abc-api
+  
+  

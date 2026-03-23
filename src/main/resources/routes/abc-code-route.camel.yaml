@@ -1,0 +1,7 @@
+  
+- rest:
+    openApi:
+      missingOperation: mock
+      specification: abc-api-api.yaml
+  
+  
